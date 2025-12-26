@@ -47,8 +47,8 @@ This repository will contain:
 ---
 
 ## 📫 Connect With Me
-- GitHub: [Your GitHub Profile Link]
-- LinkedIn: [Optional]
+- GitHub: [https://github.com/Safiullah-Siraj]
+
 
 ---
 
